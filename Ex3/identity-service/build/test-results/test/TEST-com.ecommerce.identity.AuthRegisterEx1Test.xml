@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ecommerce.identity.AuthRegisterEx1Test" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-31T02:01:21" hostname="DESKTOP-TP0JO8Q" time="0.74">
+  <properties/>
+  <testcase name="registerHashesPasswordWithBCryptAndHidesPasswordInResponse()" classname="com.ecommerce.identity.AuthRegisterEx1Test" time="0.74"/>
+  <system-out><![CDATA[09:01:18.095 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.ecommerce.identity.AuthRegisterEx1Test]: AuthRegisterEx1Test does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+09:01:18.192 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.ecommerce.identity.IdentityServiceApplication for test class com.ecommerce.identity.AuthRegisterEx1Test
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2026-12-31T09:01:18.562+07:00  INFO 20736 --- [identity-service] [    Test worker] c.e.identity.AuthRegisterEx1Test         : Starting AuthRegisterEx1Test using Java 21.0.10 with PID 20736 (started by ADMIN in M:\JAVA_BACKEND\BTVN_Devops\SS013\Ex3\identity-service)
+2026-12-31T09:01:18.563+07:00  INFO 20736 --- [identity-service] [    Test worker] c.e.identity.AuthRegisterEx1Test         : No active profile set, falling back to 1 default profile: "default"
+2026-12-31T09:01:19.148+07:00  INFO 20736 --- [identity-service] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-31T09:01:19.190+07:00  INFO 20736 --- [identity-service] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 36 ms. Found 1 JPA repository interface.
+2026-12-31T09:01:19.708+07:00  INFO 20736 --- [identity-service] [    Test worker] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-31T09:01:19.800+07:00  INFO 20736 --- [identity-service] [    Test worker] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-12-31T09:01:19.829+07:00  INFO 20736 --- [identity-service] [    Test worker] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-31T09:01:20.085+07:00  INFO 20736 --- [identity-service] [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-31T09:01:20.108+07:00  INFO 20736 --- [identity-service] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-31T09:01:20.229+07:00  INFO 20736 --- [identity-service] [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:identity_ex1_test user=SA
+2026-12-31T09:01:20.230+07:00  INFO 20736 --- [identity-service] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-31T09:01:20.697+07:00  INFO 20736 --- [identity-service] [    Test worker] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists users cascade 
+Hibernate: create table users (id varchar(255) not null, password varchar(255) not null, role varchar(255) not null, username varchar(255) not null unique, primary key (id))
+2026-12-31T09:01:20.715+07:00  INFO 20736 --- [identity-service] [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-31T09:01:21.081+07:00  WARN 20736 --- [identity-service] [    Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-31T09:01:21.106+07:00  WARN 20736 --- [identity-service] [    Test worker] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 075267ab-e45c-40e9-bb93-b13fda5eedc8
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-12-31T09:01:21.117+07:00  INFO 20736 --- [identity-service] [    Test worker] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-12-31T09:01:21.807+07:00  INFO 20736 --- [identity-service] [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-31T09:01:21.807+07:00  INFO 20736 --- [identity-service] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-31T09:01:21.808+07:00  INFO 20736 --- [identity-service] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-31T09:01:21.837+07:00  INFO 20736 --- [identity-service] [    Test worker] c.e.identity.AuthRegisterEx1Test         : Started AuthRegisterEx1Test in 3.508 seconds (process running for 4.482)
+Hibernate: select u1_0.id from users u1_0 where u1_0.username=? fetch first ? rows only
+Hibernate: insert into users (password,role,username,id) values (?,?,?,?)
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+]]></system-out>
+  <system-err><![CDATA[WARNING: A Java agent has been loaded dynamically (C:\Users\ADMIN\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.14.19\154da3a65b4f4a909d3e5bdec55d1b2b4cbb6ce1\byte-buddy-agent-1.14.19.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>

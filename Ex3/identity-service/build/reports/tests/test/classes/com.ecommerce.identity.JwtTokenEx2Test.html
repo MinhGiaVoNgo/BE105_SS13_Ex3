@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - JwtTokenEx2Test</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>JwtTokenEx2Test</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/com.ecommerce.identity.html">com.ecommerce.identity</a> &gt; JwtTokenEx2Test</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">1</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">0.280s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div id="tabs">
+<ul class="tabLinks">
+<li>
+<a href="#tab0">Tests</a>
+</li>
+<li>
+<a href="#tab1">Standard output</a>
+</li>
+</ul>
+<div id="tab0" class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="success">testTokenEndpointReturnsValidJwtWithUsernameSubAndRoleClaim()</td>
+<td class="success">0.280s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div id="tab1" class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre>2026-12-31T09:01:22.603+07:00  INFO 20736 --- [identity-service] [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.ecommerce.identity.JwtTokenEx2Test]: JwtTokenEx2Test does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-31T09:01:22.606+07:00  INFO 20736 --- [identity-service] [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.ecommerce.identity.IdentityServiceApplication for test class com.ecommerce.identity.JwtTokenEx2Test
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2026-12-31T09:01:22.625+07:00  INFO 20736 --- [identity-service] [    Test worker] com.ecommerce.identity.JwtTokenEx2Test   : Starting JwtTokenEx2Test using Java 21.0.10 with PID 20736 (started by ADMIN in M:\JAVA_BACKEND\BTVN_Devops\SS013\Ex3\identity-service)
+2026-12-31T09:01:22.625+07:00  INFO 20736 --- [identity-service] [    Test worker] com.ecommerce.identity.JwtTokenEx2Test   : No active profile set, falling back to 1 default profile: &quot;default&quot;
+2026-12-31T09:01:22.734+07:00  INFO 20736 --- [identity-service] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-31T09:01:22.741+07:00  INFO 20736 --- [identity-service] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6 ms. Found 1 JPA repository interface.
+2026-12-31T09:01:22.810+07:00  INFO 20736 --- [identity-service] [    Test worker] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-31T09:01:22.812+07:00  INFO 20736 --- [identity-service] [    Test worker] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-31T09:01:22.819+07:00  INFO 20736 --- [identity-service] [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-31T09:01:22.820+07:00  INFO 20736 --- [identity-service] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-31T09:01:22.822+07:00  INFO 20736 --- [identity-service] [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:identity_ex2_test user=SA
+2026-12-31T09:01:22.822+07:00  INFO 20736 --- [identity-service] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-31T09:01:22.850+07:00  INFO 20736 --- [identity-service] [    Test worker] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists users cascade 
+Hibernate: create table users (id varchar(255) not null, password varchar(255) not null, role varchar(255) not null, username varchar(255) not null unique, primary key (id))
+2026-12-31T09:01:22.852+07:00  INFO 20736 --- [identity-service] [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-31T09:01:22.882+07:00  WARN 20736 --- [identity-service] [    Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-31T09:01:22.887+07:00  WARN 20736 --- [identity-service] [    Test worker] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 5493bb45-7991-408e-b678-9d55b299d82a
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-12-31T09:01:22.888+07:00  INFO 20736 --- [identity-service] [    Test worker] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-12-31T09:01:22.977+07:00  INFO 20736 --- [identity-service] [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-31T09:01:22.978+07:00  INFO 20736 --- [identity-service] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-31T09:01:22.978+07:00  INFO 20736 --- [identity-service] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-31T09:01:22.982+07:00  INFO 20736 --- [identity-service] [    Test worker] com.ecommerce.identity.JwtTokenEx2Test   : Started JwtTokenEx2Test in 0.373 seconds (process running for 5.627)
+Hibernate: select u1_0.id from users u1_0 where u1_0.username=? fetch first ? rows only
+Hibernate: insert into users (password,role,username,id) values (?,?,?,?)
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+</pre>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="http://www.gradle.org">Gradle 8.11.1</a> at Dec 31, 2026, 9:01:23 AM</p>
+</div>
+</div>
+</body>
+</html>

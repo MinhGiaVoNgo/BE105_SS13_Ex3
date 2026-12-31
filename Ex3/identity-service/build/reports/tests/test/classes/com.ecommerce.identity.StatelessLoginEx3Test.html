@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - StatelessLoginEx3Test</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>StatelessLoginEx3Test</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/com.ecommerce.identity.html">com.ecommerce.identity</a> &gt; StatelessLoginEx3Test</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">1</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">0.183s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div id="tabs">
+<ul class="tabLinks">
+<li>
+<a href="#tab0">Tests</a>
+</li>
+<li>
+<a href="#tab1">Standard output</a>
+</li>
+</ul>
+<div id="tab0" class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="success">loginReturnsJwtWithoutCreatingHttpSessionAndRejectsInvalidCredentialsWith401()</td>
+<td class="success">0.183s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div id="tab1" class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre>2026-12-31T09:01:23.268+07:00  INFO 20736 --- [identity-service] [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.ecommerce.identity.StatelessLoginEx3Test]: StatelessLoginEx3Test does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-31T09:01:23.271+07:00  INFO 20736 --- [identity-service] [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.ecommerce.identity.IdentityServiceApplication for test class com.ecommerce.identity.StatelessLoginEx3Test
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2026-12-31T09:01:23.291+07:00  INFO 20736 --- [identity-service] [    Test worker] c.e.identity.StatelessLoginEx3Test       : Starting StatelessLoginEx3Test using Java 21.0.10 with PID 20736 (started by ADMIN in M:\JAVA_BACKEND\BTVN_Devops\SS013\Ex3\identity-service)
+2026-12-31T09:01:23.291+07:00  INFO 20736 --- [identity-service] [    Test worker] c.e.identity.StatelessLoginEx3Test       : No active profile set, falling back to 1 default profile: &quot;default&quot;
+2026-12-31T09:01:23.408+07:00  INFO 20736 --- [identity-service] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-31T09:01:23.414+07:00  INFO 20736 --- [identity-service] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 5 ms. Found 1 JPA repository interface.
+2026-12-31T09:01:23.472+07:00  INFO 20736 --- [identity-service] [    Test worker] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-31T09:01:23.475+07:00  INFO 20736 --- [identity-service] [    Test worker] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-31T09:01:23.480+07:00  INFO 20736 --- [identity-service] [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-31T09:01:23.481+07:00  INFO 20736 --- [identity-service] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-12-31T09:01:23.483+07:00  INFO 20736 --- [identity-service] [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection conn20: url=jdbc:h2:mem:identity_ex3_test user=SA
+2026-12-31T09:01:23.483+07:00  INFO 20736 --- [identity-service] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-12-31T09:01:23.510+07:00  INFO 20736 --- [identity-service] [    Test worker] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists users cascade 
+Hibernate: create table users (id varchar(255) not null, password varchar(255) not null, role varchar(255) not null, username varchar(255) not null unique, primary key (id))
+2026-12-31T09:01:23.512+07:00  INFO 20736 --- [identity-service] [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-31T09:01:23.544+07:00  WARN 20736 --- [identity-service] [    Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-31T09:01:23.547+07:00  WARN 20736 --- [identity-service] [    Test worker] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 205f0a15-38bc-45dd-869f-d98d8a05e85c
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-12-31T09:01:23.548+07:00  INFO 20736 --- [identity-service] [    Test worker] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-12-31T09:01:23.621+07:00  INFO 20736 --- [identity-service] [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-31T09:01:23.622+07:00  INFO 20736 --- [identity-service] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-31T09:01:23.622+07:00  INFO 20736 --- [identity-service] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-31T09:01:23.625+07:00  INFO 20736 --- [identity-service] [    Test worker] c.e.identity.StatelessLoginEx3Test       : Started StatelessLoginEx3Test in 0.351 seconds (process running for 6.27)
+Hibernate: select u1_0.id from users u1_0 where u1_0.username=? fetch first ? rows only
+Hibernate: insert into users (password,role,username,id) values (?,?,?,?)
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+</pre>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="http://www.gradle.org">Gradle 8.11.1</a> at Dec 31, 2026, 9:01:23 AM</p>
+</div>
+</div>
+</body>
+</html>

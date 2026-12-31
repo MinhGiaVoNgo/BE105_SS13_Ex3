@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ecommerce.identity.JwtTokenEx2Test" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-31T02:01:22" hostname="DESKTOP-TP0JO8Q" time="0.28">
+  <properties/>
+  <testcase name="testTokenEndpointReturnsValidJwtWithUsernameSubAndRoleClaim()" classname="com.ecommerce.identity.JwtTokenEx2Test" time="0.28"/>
+  <system-out><![CDATA[2026-12-31T09:01:22.603+07:00  INFO 20736 --- [identity-service] [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.ecommerce.identity.JwtTokenEx2Test]: JwtTokenEx2Test does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-31T09:01:22.606+07:00  INFO 20736 --- [identity-service] [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.ecommerce.identity.IdentityServiceApplication for test class com.ecommerce.identity.JwtTokenEx2Test
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2026-12-31T09:01:22.625+07:00  INFO 20736 --- [identity-service] [    Test worker] com.ecommerce.identity.JwtTokenEx2Test   : Starting JwtTokenEx2Test using Java 21.0.10 with PID 20736 (started by ADMIN in M:\JAVA_BACKEND\BTVN_Devops\SS013\Ex3\identity-service)
+2026-12-31T09:01:22.625+07:00  INFO 20736 --- [identity-service] [    Test worker] com.ecommerce.identity.JwtTokenEx2Test   : No active profile set, falling back to 1 default profile: "default"
+2026-12-31T09:01:22.734+07:00  INFO 20736 --- [identity-service] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-31T09:01:22.741+07:00  INFO 20736 --- [identity-service] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6 ms. Found 1 JPA repository interface.
+2026-12-31T09:01:22.810+07:00  INFO 20736 --- [identity-service] [    Test worker] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-31T09:01:22.812+07:00  INFO 20736 --- [identity-service] [    Test worker] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-31T09:01:22.819+07:00  INFO 20736 --- [identity-service] [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-31T09:01:22.820+07:00  INFO 20736 --- [identity-service] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-31T09:01:22.822+07:00  INFO 20736 --- [identity-service] [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:identity_ex2_test user=SA
+2026-12-31T09:01:22.822+07:00  INFO 20736 --- [identity-service] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-31T09:01:22.850+07:00  INFO 20736 --- [identity-service] [    Test worker] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists users cascade 
+Hibernate: create table users (id varchar(255) not null, password varchar(255) not null, role varchar(255) not null, username varchar(255) not null unique, primary key (id))
+2026-12-31T09:01:22.852+07:00  INFO 20736 --- [identity-service] [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-31T09:01:22.882+07:00  WARN 20736 --- [identity-service] [    Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-31T09:01:22.887+07:00  WARN 20736 --- [identity-service] [    Test worker] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 5493bb45-7991-408e-b678-9d55b299d82a
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-12-31T09:01:22.888+07:00  INFO 20736 --- [identity-service] [    Test worker] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-12-31T09:01:22.977+07:00  INFO 20736 --- [identity-service] [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-31T09:01:22.978+07:00  INFO 20736 --- [identity-service] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-31T09:01:22.978+07:00  INFO 20736 --- [identity-service] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-31T09:01:22.982+07:00  INFO 20736 --- [identity-service] [    Test worker] com.ecommerce.identity.JwtTokenEx2Test   : Started JwtTokenEx2Test in 0.373 seconds (process running for 5.627)
+Hibernate: select u1_0.id from users u1_0 where u1_0.username=? fetch first ? rows only
+Hibernate: insert into users (password,role,username,id) values (?,?,?,?)
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
